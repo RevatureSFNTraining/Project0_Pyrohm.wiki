@@ -1,6 +1,8 @@
 Notes
 
-    created my erd wip
+    created my ERD (wip)
+
+        based on transportation of goods
 
         currently contains 8 objects
 
