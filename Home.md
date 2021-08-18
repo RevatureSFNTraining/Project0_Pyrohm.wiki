@@ -1,6 +1,6 @@
 Welcome to the Project0_Pyrohm wiki!
 
-This is a test submission. Btw, pizza is the perfect food*
+Pizza is the perfect food*
 
 08/18/2021
 
