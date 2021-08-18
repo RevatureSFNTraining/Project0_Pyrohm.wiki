@@ -1,8 +1,10 @@
-created my erd wip
+Notes
 
-    currently contains 8 objects
+    created my erd wip
 
-to do
+        currently contains 8 objects
+
+To do
 
     ensure proper usage of junction and relationship types
 
