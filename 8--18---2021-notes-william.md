@@ -1,0 +1,1 @@
+I am finishing up my ERD. I have my basic framework of it down and I just have a few last things to tweak. I pushed the current rough copy I have and would love to hear feedback. I feel pretty good about what we've learned so far and I feel like I'm pretty caught up at the moment.
