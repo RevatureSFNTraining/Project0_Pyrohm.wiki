@@ -1,0 +1,1 @@
+Started design for the Data Model (ERD). I currently have 7 objects, and need to come up with at least one more object. 
