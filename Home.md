@@ -15,3 +15,13 @@ Standup
         create discord server
 
         create discord dm group
+
+08/19/2021
+
+Standup
+
+    Finishing up ERD
+
+    Complete Week 1 Review Sheet together after 6pm today for tomorrow
+
+    Implement parts of ERD on trailhead P0 org
