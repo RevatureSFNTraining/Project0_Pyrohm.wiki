@@ -30,8 +30,8 @@ Standup
 
 Standup
 
-	already working on object implementation
+    already working on object implementation
 
-	finished week 1 review
+    finished week 1 review
 
-	basic security set
+    basic security set
