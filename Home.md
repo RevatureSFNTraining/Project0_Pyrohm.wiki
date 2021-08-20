@@ -25,3 +25,13 @@ Standup
     Complete Week 1 Review Sheet together after 6pm today for tomorrow
 
     Implement parts of ERD on trailhead P0 org
+
+8/20/2021
+
+Standup
+
+	already working on object implementation
+
+	finished week 1 review
+
+	basic security set
