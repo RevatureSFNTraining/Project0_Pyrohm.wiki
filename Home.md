@@ -35,3 +35,14 @@ Standup
     finished week 1 review
 
     basic security set
+
+8/23/2021
+
+Standup
+
+    complaints on content and speed
+
+    project 0 week 1 tasks are mostly done for everyone
+
+    need to work on UI
+
