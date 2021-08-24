@@ -46,3 +46,8 @@ Standup
 
     need to work on UI
 
+8/24/2021
+
+Standup
+
+    all of us studied for QC and reviewed the exams from yesterday
