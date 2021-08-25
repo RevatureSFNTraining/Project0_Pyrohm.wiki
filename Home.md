@@ -60,6 +60,8 @@ Standup
 
 	record level security problem was actually because of "recently viewed" being the default setting
 
+	Julius fixing up profiles and needs to figure out how to use dynamic forms
+
 	Matthew fixed sharing rules, dynamic forms, record types, junction object
 
 	John fixing dynamic forms and UI
