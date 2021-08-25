@@ -51,3 +51,23 @@ Standup
 Standup
 
     all of us studied for QC and reviewed the exams from yesterday
+
+08/25/2021
+
+Standup
+
+	Everyone working on fixing their projects
+
+	record level security problem was actually because of "recently viewed" being the default setting
+
+	Matthew fixed sharing rules, dynamic forms, record types, junction object
+
+	John fixing dynamic forms and UI
+
+	Zabian working on UI
+
+	Shahid finishing security and then work on UI later today
+
+	William fixed most of the problems with his project that he can remember and now working on trailheads based on github
+
+	William needs a reminder on things to fix on his project (lost notes due to crash)
