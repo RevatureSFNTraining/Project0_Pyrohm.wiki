@@ -73,3 +73,18 @@ Standup
 	William fixed most of the problems with his project that he can remember and now working on trailheads based on github
 
 	William needs a reminder on things to fix on his project (lost notes due to crash)
+
+08/26/2021 
+
+Standup 
+
+       Shahid working on UI for his project. Moving on to APEX today. 
+
+       John is working on setting up apex with visual studio code and completing trailheads.
+
+       Matt is working on trail heads for APEX and Query basics. He also worked on the review sheet.
+
+       William is comfortable with his project and making progress with trailheads for APEX, git, and vscode (setup).
+
+       Zabian is working on trailheads for APEX and completing exercises. He is also working on his UI aiming to have it done by EOD.
+
