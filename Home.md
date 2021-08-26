@@ -88,3 +88,5 @@ Standup
 
        Zabian is working on trailheads for APEX and completing exercises. He is also working on his UI aiming to have it done by EOD.
 
+       Julius added remaining objects to project. Working on APEX trailheads.
+
