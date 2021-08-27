@@ -90,3 +90,18 @@ Standup
 
        Julius added remaining objects to project. Working on APEX trailheads.
 
+08/27/2021
+
+Standup
+
+     Shahid is done with the project working on trailheads for Apex and going over notes.
+     
+     John working on Apex trail heads and reviewing notes
+
+     Matt is working on DML with Apex and working on the study guide. 
+
+     William is working on P0-2 and completing practice exercises.
+
+     Zabian is working on Apex exercises.
+
+     Julius is working on triggers for Apex.
