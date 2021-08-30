@@ -111,6 +111,7 @@ Standup
 Standup 
      
 Notes
+
      John had trouble setting up triggers. He was able to upload his project on 
      github.
 
