@@ -105,3 +105,38 @@ Standup
      Zabian is working on Apex exercises.
 
      Julius is working on triggers for Apex.
+
+08/30/21
+
+Standup 
+     
+Notes
+     John had trouble setting up triggers. He was able to upload his project on 
+     github.
+
+     William got a few triggers done. Have one more planned that I'm working on. Studied and filled out the study guide.
+
+     Zabian has been studying for the exam.
+
+     Matt started the project. Spent a lot of time studying and reinforcing concepts. 
+
+     Julius studied and tested code in practice org. No implementation in project org. 
+
+     Shahid still working on implementing triggers into his project.
+     
+  
+ To-Do
+
+     John working on setting up triggers for project and push to the repo.
+
+     William  is planning to work on learning new concepts and implement testing.
+ 
+     Zabian is working on implementing triggers within my project.
+
+     Matt is working on completing his project and tail heads swiftly.
+
+     Julius  He is going to read up on documentation tonight for implementation.
+
+     Shahid is goint to implement triggers for project.
+
+      
