@@ -138,6 +138,38 @@ Notes
 
      Julius  He is going to read up on documentation tonight for implementation.
 
-     Shahid is goint to implement triggers for project.
+     Shahid is going to implement triggers for project.
 
+08/31/2021
+
+Standup 
+     
+Notes
+
+     John is working on finalizing trigger concepts. Studied for QC.
+
+     William studied for QC, got triggers done, and struggling with last trigger test unit. 
+
+     Zabian prepared for QC, reviewed trailheads, and started triggers + testing.
+
+     Matt studied on QC and worked on his project.
+
+     Julius learning more examples of SOQL and studied for QC.
+
+     Shahid went over questions for QC. Re-watched lectures to get better understanding.
+     
+  
+ To-Do
+
+     John working on implementation of triggers and tests. 
+
+     William  going to be debugging tests today to finalize project. 
+ 
+     Zabian working on trigger and testing implementation.
+
+     Matt working on finishing project.
+
+     Julius  working on completing triggers and test setup.
+
+     Shahid working on triggers for project.
       
