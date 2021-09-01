@@ -172,4 +172,37 @@ Notes
      Julius  working on completing triggers and test setup.
 
      Shahid working on triggers for project.
+
+09/01/2021
+
+Standup 
+     
+Notes
+
+     John worked on finishing up project. Having an issue debugging testing.
+
+     William finished up project helping others.
+
+     Zabian working on getting the testing portion of the project done
+
+     Matt worked on project.
+
+     Julius having issues with testing.
+
+     Shahid having a problem with project.
+     
+  
+ To-Do
+
+     John finish testing.
+
+     William done project waiting for new part of project instructions.
+ 
+     Zabian Working on getting the testing portion of the project done
+
+     Matt finish project.
+
+     Julius debugging test coverage.
+
+     Shahid working on starting project.
       
