@@ -205,4 +205,36 @@ Notes
      Julius debugging test coverage.
 
      Shahid working on starting project.
-      
+
+09/02/2021
+
+Standup 
+     
+Notes
+
+     John worked on tests and did trailhead.
+
+     William studying new content.
+
+     Zabian worked on tests yesterday. 
+
+     Matt did his project.
+
+     Julius brushed up org objects and security.
+
+     Shahid worked on getting tests to work and reviewed notes.
+     
+  
+ To-Do
+
+     John finish the tests that are throwing errors.
+
+     William practice new conent then start the next part of the project.
+ 
+     Zabian go through new material.
+
+     Matt going to work on trailheads for new material.
+
+     Julius research to fix code.
+
+     Shahid working on finishing project.
