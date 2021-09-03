@@ -238,3 +238,36 @@ Notes
      Julius research to fix code.
 
      Shahid working on finishing project.
+
+09/03/2021
+
+Standup 
+     
+Notes
+
+     John worked on workflows.
+
+     William worked on trailheads for project.
+
+     Zabian worked on trailheads.
+
+     Matt did trailheads.
+
+     Julius worked on project overall.
+
+     Shahid worked on trailheads.
+     
+  
+ To-Do
+
+     John going to work on flows today.
+
+     William going to do process builder.
+ 
+     Zabian go through new material.
+
+     Matt going to work on trailheads for new material.
+
+     Julius continue to work on project.
+
+     Shahid going to work on process builder.
