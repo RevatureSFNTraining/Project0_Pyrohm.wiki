@@ -271,3 +271,30 @@ Notes
      Julius continue to work on project.
 
      Shahid going to work on process builder.
+
+# 9/7/21
+## Notes
+     William finished the project part 3 and is working on finalizing his presentation. Also studied for the exams today.
+
+     John worked on trailheads and studied for exams.
+
+     Shahid finished up my process builder, flows, and validation rules for the project.
+
+     Julius worked on presentation and studied for exams.
+
+     Zabian spent time going through trailheads for the project and studying for the exam today.
+
+     Matt Studied.
+
+## To-Do
+     William is going to work on finishing his presentation.
+
+     John is going to finish project presentation.
+
+     Shahid is going to look into workflows.
+
+     Julius is going to finish up implementation of part 3 of project.
+
+     Zabian is going to finish up working on the project.
+
+     Matt is going to work on the project.
