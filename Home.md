@@ -298,3 +298,19 @@ Notes
      Zabian is going to finish up working on the project.
 
      Matt is going to work on the project.
+
+# 9/8/21
+## Notes
+     William worked on his presentation for today.
+     John worked on the project.
+     Julius worked on the project.
+     Zabian worked on finishing the project for presentation.
+     Matt finished up the project.
+     
+## To-Do
+     William is going to start going over this weeks stuff and thinking about project 1.
+     John is going to start going over new material for week 4.
+     Julius is going to start studying this weeks material.
+     Zabian is going to finish the project and start studying for this week's material.
+     Matt is going to start studying.
+     
