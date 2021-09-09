@@ -322,3 +322,26 @@ Notes
 
      Matt is going to start studying.
      
+# 9/9/21
+## Notes
+     William studied and looked up some information on visualforce.
+
+     John worked visual force trailheads.
+
+     Julius reviewed old html files he made.
+
+     Zabian reviewed trailhead for new material.
+
+     Matt looked into visualforce and studied.
+     
+## To-Do
+     William is going to do some trailheads on visualforce.
+
+     John is going to do more trailheads.
+
+     Julius is going to  research visualforce.
+
+     Zabian is going to continue working on learning new material.
+
+     Matt is going to work on learning visualforce and other topics from this week.
+     
