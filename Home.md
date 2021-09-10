@@ -345,3 +345,26 @@ Notes
 
      Matt is going to work on learning visualforce and other topics from this week.
      
+# 9/10/21
+## Notes
+     William worked on all of the exercises and did some trailheads.
+
+     John worked on visualforce trail heads and studied for the practice exam.
+
+     Julius worked on fixing project stuff.
+
+     Zabian spent time preparing for presentation.
+
+     Matt worked on challenges and trail heads.
+     
+## To-Do
+     William is going to work on more trailheads for visualforce and start thinking about project 1.
+
+     John is going to start project 1 page.
+
+     Julius is going to figure out experience cloud hosting.
+
+     Zabian is going to start thinking about project 1.
+
+     Matt is going to work on more trail heads and think about project 1.
+     
